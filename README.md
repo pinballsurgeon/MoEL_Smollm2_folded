@@ -6,6 +6,8 @@ Twelve attention output projections in SmolLM2-135M are replaced with rank-196 f
 attention state (576) → right factor (196) → left factor (576) → remaining model → next token
 ```
 
+![Portrait still from MoEL folded weight space](cover.jpg)
+
 ## CPU quickstart
 
 Use Python 3.13, PyTorch 2.15.0 CPU, Transformers 4.57.6, and Safetensors. Supply a local base checkpoint matching the digest in [the manifest](checkpoint/manifest.json).
