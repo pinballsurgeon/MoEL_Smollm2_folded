@@ -1,0 +1,36 @@
+{
+  "base_model": "HuggingFaceTB/SmolLM2-135M",
+  "base_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+  "factors_sha256": "4316cbc8f52fd96d4247a7c87befb6684e6f536cd8123d653e711a8d69a79c14",
+  "ranks": {
+    "10": 196,
+    "11": 196,
+    "12": 196,
+    "13": 196,
+    "14": 196,
+    "15": 196,
+    "16": 196,
+    "17": 196,
+    "18": 196,
+    "19": 196,
+    "20": 196,
+    "21": 196
+  },
+  "selected": {
+    "split": "validation",
+    "candidate": "distilled-3e-05-labels0.05",
+    "step": 5,
+    "mean_nll_delta": 0.01407955912873149,
+    "worst_document_nll": 0.045134082436561584,
+    "teacher_kl": 0.01576495182234794,
+    "agreement": 0.9210526347160339,
+    "document_nll_deltas": [
+      0.004662121646106243,
+      -0.011183341033756733,
+      0.045134082436561584,
+      0.017705373466014862
+    ],
+    "factor_payload_bytes": 5419008,
+    "saved_dense_bytes": 2543616
+  }
+}
