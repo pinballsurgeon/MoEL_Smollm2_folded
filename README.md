@@ -20,18 +20,18 @@ The trace records greedy tokens from both models and indicates whether each pred
 
 [Recorded generation](generation.json) · [Checkpoint card](checkpoint/README.md)
 
-The portrait film and factor weights are separate release assets.
+[Portrait film](https://huggingface.co/polartown/folded-smollm2/resolve/main/media/moel-folded-weight-space.mp4) · [Download the factors](https://huggingface.co/polartown/folded-smollm2)
 
 ## Hugging Face
 
-The planned model ID is `polartown/folded-smollm2`. Once the model is public, download its factors and the matching base, then run the same comparison.
+Download the public factors and the matching base, then run the same comparison.
 
 ```python
 from huggingface_hub import snapshot_download
 from compare import run
 
 base = snapshot_download("HuggingFaceTB/SmolLM2-135M")
-patch = snapshot_download("polartown/folded-smollm2")
+patch = snapshot_download("polartown/folded-smollm2", allow_patterns=["manifest.json", "factors.safetensors"])
 trace = run(base, patch, "The capital of France is", 16)
 print(trace["rows"][-1]["folded"])
 ```
