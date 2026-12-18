@@ -1,0 +1,134 @@
+{
+  "prompt": "The capital of France is",
+  "decoding": "greedy",
+  "rows": [
+    {
+      "step": 1,
+      "same_prefix": true,
+      "dense_id": 260,
+      "folded_id": 260,
+      "dense": " the",
+      "folded": " the"
+    },
+    {
+      "step": 2,
+      "same_prefix": true,
+      "dense_id": 3575,
+      "folded_id": 3575,
+      "dense": " the capital",
+      "folded": " the capital"
+    },
+    {
+      "step": 3,
+      "same_prefix": true,
+      "dense_id": 282,
+      "folded_id": 282,
+      "dense": " the capital of",
+      "folded": " the capital of"
+    },
+    {
+      "step": 4,
+      "same_prefix": true,
+      "dense_id": 260,
+      "folded_id": 260,
+      "dense": " the capital of the",
+      "folded": " the capital of the"
+    },
+    {
+      "step": 5,
+      "same_prefix": true,
+      "dense_id": 1798,
+      "folded_id": 1798,
+      "dense": " the capital of the country",
+      "folded": " the capital of the country"
+    },
+    {
+      "step": 6,
+      "same_prefix": true,
+      "dense_id": 30,
+      "folded_id": 30,
+      "dense": " the capital of the country.",
+      "folded": " the capital of the country."
+    },
+    {
+      "step": 7,
+      "same_prefix": true,
+      "dense_id": 198,
+      "folded_id": 198,
+      "dense": " the capital of the country.\n",
+      "folded": " the capital of the country.\n"
+    },
+    {
+      "step": 8,
+      "same_prefix": true,
+      "dense_id": 198,
+      "folded_id": 198,
+      "dense": " the capital of the country.\n\n",
+      "folded": " the capital of the country.\n\n"
+    },
+    {
+      "step": 9,
+      "same_prefix": true,
+      "dense_id": 504,
+      "folded_id": 504,
+      "dense": " the capital of the country.\n\nThe",
+      "folded": " the capital of the country.\n\nThe"
+    },
+    {
+      "step": 10,
+      "same_prefix": true,
+      "dense_id": 3575,
+      "folded_id": 3575,
+      "dense": " the capital of the country.\n\nThe capital",
+      "folded": " the capital of the country.\n\nThe capital"
+    },
+    {
+      "step": 11,
+      "same_prefix": true,
+      "dense_id": 282,
+      "folded_id": 282,
+      "dense": " the capital of the country.\n\nThe capital of",
+      "folded": " the capital of the country.\n\nThe capital of"
+    },
+    {
+      "step": 12,
+      "same_prefix": true,
+      "dense_id": 4649,
+      "folded_id": 4649,
+      "dense": " the capital of the country.\n\nThe capital of France",
+      "folded": " the capital of the country.\n\nThe capital of France"
+    },
+    {
+      "step": 13,
+      "same_prefix": true,
+      "dense_id": 314,
+      "folded_id": 314,
+      "dense": " the capital of the country.\n\nThe capital of France is",
+      "folded": " the capital of the country.\n\nThe capital of France is"
+    },
+    {
+      "step": 14,
+      "same_prefix": true,
+      "dense_id": 260,
+      "folded_id": 260,
+      "dense": " the capital of the country.\n\nThe capital of France is the",
+      "folded": " the capital of the country.\n\nThe capital of France is the"
+    },
+    {
+      "step": 15,
+      "same_prefix": true,
+      "dense_id": 3575,
+      "folded_id": 3575,
+      "dense": " the capital of the country.\n\nThe capital of France is the capital",
+      "folded": " the capital of the country.\n\nThe capital of France is the capital"
+    },
+    {
+      "step": 16,
+      "same_prefix": true,
+      "dense_id": 282,
+      "folded_id": 282,
+      "dense": " the capital of the country.\n\nThe capital of France is the capital of",
+      "folded": " the capital of the country.\n\nThe capital of France is the capital of"
+    }
+  ]
+}
